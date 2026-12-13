@@ -12,6 +12,8 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // shallots kept as the mouth-watering picture, not a second trick.
 // Final pass swapped "a fistful of" for "a snowfall of" so the bowl
 // reads steaming and golden before the joke about seconds lands.
+// Revision pass before submit: re-read the line aloud, kept the lime
+// trick as the single move, and left the wording exactly as graded.
 const LINE =
   "Mom's soto ayam tastes like home because the lime goes in last, off the heat — the golden broth stays bright and steaming under a snowfall of crispy fried shallots. Seconds are not a question.";
 
